@@ -1,0 +1,25 @@
+
+
+.time-display-wrapper {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  direction: ltr;
+  user-select: none;
+}
+
+.time-display-main {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.time-display-centiseconds {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--accent-focus);
+  margin-left: 2px;
+}

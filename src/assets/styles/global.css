@@ -1,0 +1,112 @@
+:root {
+  --bg-canvas: #181b20;
+  --bg-surface: #20242b;
+  --bg-elevated: #282d36;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+
+  --shadow-extruded: 8px 8px 18px #111318, -8px -8px 18px #292e37;
+  --shadow-extruded-sm: 4px 4px 10px #111318, -4px -4px 10px #292e37;
+  --shadow-inset: inset 5px 5px 10px #111318, inset -5px -5px 10px #292e37;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --accent-start: #86efac;
+  --accent-stop: #fca5a5;
+  --accent-focus: #f59e0b;
+  --accent-break: #38bdf8;
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --radius-pill: 999px;
+  --radius-card: 24px;
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.laps-list::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.laps-list {
+  scrollbar-width: none;
+}
+
+.timer-page {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--bg-surface);
+  border-radius: 32px;
+  box-shadow: var(--shadow-extruded);
+  border: 1px solid var(--border-subtle);
+  padding: 2.25rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.timer-header {
+  width: 100%;
+  min-height: 34px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.timer-pill-badge {
+  min-height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  color: var(--text-secondary);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-canvas);
+  box-shadow: var(--shadow-inset);
+}
+
+.timer-dial-outer {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background-color: var(--bg-surface);
+  box-shadow: var(--shadow-extruded);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+}
+
+.timer-dial-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--bg-canvas);
+  box-shadow: var(--shadow-inset);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.timer-controls {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}

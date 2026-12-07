@@ -1,0 +1,68 @@
+.home-main {
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  padding: 2rem 1.5rem;
+  direction: rtl;
+}
+
+.home-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.35rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-surface);
+  box-shadow: var(--shadow-inset);
+}
+
+.home-tab-btn {
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem 1.15rem;
+  border-radius: var(--radius-pill);
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.85rem;
+  background-color: transparent;
+  color: var(--text-secondary);
+  transition: color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-tab-btn:hover:not(.is-active) {
+  color: var(--text-primary);
+}
+
+.home-tab-btn:focus-visible {
+  outline: 2px solid var(--accent-focus);
+  outline-offset: 2px;
+}
+
+.home-tab-btn.is-active {
+  background-color: var(--bg-elevated);
+  box-shadow: var(--shadow-extruded-sm);
+  color: var(--text-primary);
+}
+
+.home-tab-btn.is-active[data-tab="pomodoro"] {
+  color: var(--accent-focus);
+}
+
+@media (max-width: 375px) {
+  .home-main {
+    padding: 1.5rem 1rem;
+    gap: 1.25rem;
+  }
+
+  .home-tab-btn {
+    padding: 0.45rem 0.95rem;
+    font-size: 0.8rem;
+  }
+}
